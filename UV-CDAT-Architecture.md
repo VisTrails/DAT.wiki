@@ -1,0 +1,33 @@
+This page's goal is to serve as a list of requirements for the UV-CDAT project, spelling out all the components that need to be there with who owns it, pointers to documentation/how to test it out, and some integration details.
+
+# GUI
+
+The UV-CDAT graphical user interface will be the DAT.
+
+# Data manipulation
+
+cdms2 provides the NetCDF loading facilities. It lives in the uvcdat repository ([Packages/cdms2](https://github.com/UV-CDAT/uvcdat/tree/master/Packages/cdms2)).
+
+cdms is the old version ([libcdms repository](https://github.com/UV-CDAT/libcdms)) currently not built by UV-CDAT. Also deprecated: Numeric, MA, MV, regrid are the old modules.
+
+Other modules: numpy, ma, regrid2
+
+Documentation: http://uv-cdat.llnl.gov/documentation/cdms/cdms.html
+
+In the GUI: the uvcdat_cdms package has variable loading and operation modules. A DAT variable loader should allow to create a variable, the operations (regrid, ...) should be accessible from the calculator.
+
+# Other utilities
+
+Documentation: http://uv-cdat.llnl.gov/documentation/utilities/utilities.html
+
+# Plotting
+
+All the plotting is currently done through vcs. It uses vtk as the backend. It lives in the uvcdat repository ([Packages/vcs](https://github.com/UV-CDAT/uvcdat/tree/master/Packages/vcs)).
+
+Documentation: http://uv-cdat.llnl.gov/documentation/vcs/vcs.html
+
+In the GUI: the uvcdat_cdms package has the plots. They all take CDMSVariable as input.
+
+_**TODO:** document plot_type/graphic_method/colormap requirements here_
+
+# Diagnostics
