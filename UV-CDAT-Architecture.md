@@ -2,7 +2,7 @@ This page's goal is to serve as a list of requirements for the UV-CDAT project, 
 
 # GUI
 
-The UV-CDAT graphical user interface will be the DAT.
+The UV-CDAT graphical user interface will be the [DAT](https://github.com/VisTrails/DAT). [VisTrails](https://github.com/VisTrails/VisTrails) is used as the backend to assemble workflows and capture provenance; DAT adds a custom interface built on top of the spreadsheet, with concepts of variables and plots (loaders, plots and operations are provided by packages). All of UV-CDAT would thus be (a) package(s) loaded into the DAT.
 
 # Data manipulation
 
@@ -31,3 +31,5 @@ In the GUI: the uvcdat_cdms package has the plots. They all take CDMSVariable as
 _**TODO:** document plot_type/graphic_method/colormap requirements here_
 
 # Diagnostics
+
+Unknown?
