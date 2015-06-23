@@ -22,14 +22,14 @@ Documentation: http://uv-cdat.llnl.gov/documentation/utilities/utilities.html
 
 # Plotting
 
-All the plotting is currently done through vcs. It uses vtk as the backend. It lives in the uvcdat repository ([Packages/vcs](https://github.com/UV-CDAT/uvcdat/tree/master/Packages/vcs)).
+All the plotting is currently done through vcs (but matplotlib, ... plots are being considered). It uses vtk as the backend. It lives in the uvcdat repository ([Packages/vcs](https://github.com/UV-CDAT/uvcdat/tree/master/Packages/vcs)).
 
 Documentation: http://uv-cdat.llnl.gov/documentation/vcs/vcs.html
 
-In the GUI: the uvcdat_cdms package has the plots. They all take CDMSVariable as input.
+In the GUI: the uvcdat_cdms package has the plots. They all take CDMSVariable as input (_TODO: and numpy/others?_)
 
-_**TODO:** document plot_type/graphic_method/colormap requirements here_
+vcs has different plot types, some 2D and some 3D, e.g. 'Boxfill', 'Isoline', '3D_Scalar'. It also has graphics methods, depending on the plot, e.g. 'default', 'polar', 'robinson'. The templates control formatting of the output and are apparently not available in current UV-CDAT; new ones can be created and reused by the user.
 
 # Diagnostics
 
-Unknown?
+TODO: I don't know. Probably does a bunch of plots and reports automatically from some data in an strict structure.
